@@ -2,11 +2,12 @@
 #include <iostream>
 using namespace std;
 
+//Koristen AI za ispravak sintaksnih pogresaka i bolje razumijevanje petlja
 int main()
 {
     int n;
-    char v, p;
-
+    char v;
+    char p;
     cout << "Unesi velicinu: ";
     cin >> n;
     if (!((2 <= n) && (n <= 20)))
