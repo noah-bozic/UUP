@@ -17,7 +17,7 @@ int main() {
     int c = n % 10; n /= 10;
     int b = n % 10; n /= 10;
     int a = n % 10; n /= 10;
-    cout << a << ".....\n";
+    cout << a << "....." << endl;
     cout << "." << b << "...." << endl;
     cout << ".." << c << "..." << endl;
     cout << "..." << d << ".." << endl;
