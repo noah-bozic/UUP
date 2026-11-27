@@ -4,7 +4,7 @@ using namespace std;
 int main()
 {
 	int x;
-	cout << "Unesi sirinu dijamanta: ";
+	cout << "Unesi cijei broj: ";
 	cin >> x;
 	if (!((5 <= x) && (x <= 100)))
 	{
