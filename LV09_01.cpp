@@ -5,8 +5,8 @@ using namespace std;
 
 int main()
 {
-    int g;
-    int d;
+    char g;
+    char d;
     cout << "Unesi znak za horizontalnu granicu";
     cin >> g;
     cout << "Unesi znak za vertikalnu granicu";
