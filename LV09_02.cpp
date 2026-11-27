@@ -13,12 +13,13 @@ int main()
 	{
 		if (n % 2 == 0)
 		{
-			cout << "Pogresan unos!"
+			cout << "Pogresan unos!";
 			return 0;
 		}
 	}
 	else
 	{
+		"Pogresan unos!";
 		return 0;
 	}
 	for (int i = 1; i <= n; i++)
