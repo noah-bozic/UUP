@@ -39,4 +39,5 @@ int main()
     {
         cout << min << " " << P;
     }
+    return 0;
 }
